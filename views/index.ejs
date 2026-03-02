@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Real-Time Tracking App</title>
+
+  <!-- App CSS -->
+  <link rel="stylesheet" href="/css/style.css" />
+
+  <!-- Leaflet CSS (NO integrity, NO crossorigin) -->
+  <link
+    rel="stylesheet"
+    href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+  />
+</head>
+
+<body>
+    
+    <div id="search-box">
+  <input
+    type="text"
+    id="destination"
+    placeholder="Enter destination"
+  />
+  <button id="routeBtn">Find Route</button>
+</div>
+
+  <!-- Map container -->
+  <div id="map"></div>
+
+  <!-- Socket.io (served by your server) -->
+  <script src="/socket.io/socket.io.js"></script>
+
+  <!-- Leaflet JS (NO integrity, NO crossorigin) -->
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+
+  <!-- Your app script -->
+  <script src="/js/script.js"></script>
+</body>
+</html>
